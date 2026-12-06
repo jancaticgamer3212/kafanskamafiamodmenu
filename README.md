@@ -6,7 +6,7 @@ Jer je Gemini koji je napravio igricu zaboravio patchati XSS kodove na stranici.
 
 ## Slike
 
-![MENI]()
+![MENI](image (1).png)
 
 
 
