@@ -23,7 +23,7 @@ Roles Promjeni ulogu
 
 ## Kako koristiti!
 
-1. Instaliraj najnoviji [Release](https://example.com)
+1. Instaliraj najnoviji [Release](https://github.com/jancaticgamer3212/kafanskamafiamodmenu/releases/download/Releases/kafanskamafia.zip)
 2. Extractaj zip
 3. Otvori folder pa otvori fajl xss-lab.cmd
 4. Kafanska mafia ce se ucitati sa Mod Menijem!
