@@ -1,5 +1,8 @@
 # (WIP) Mod Meni Za Kafansku Mafiju (https://ssmajson.ct.ws/kafanskamafia/)
 
+## VAZNO!!
+
+- SSMAJSON JE NAPOKON I NAZALOST PATCHOVO EXPLOIT! OVO SE NE MOZE VISE KORISTITI :( OBAVJESTIM KADA POPRAVIM ILI NADEM NOVI EXPLOIT JER ZNAM DA JE IZOSTAVIO NESTO 100%
 ## Kako radi?
 
 Jer je Gemini koji je napravio igricu zaboravio patchati XSS kodove na stranici. To je lekcija da ne koristi te glupi ai za pravljenje vazni stvari. Koristite Claude AI!!
