@@ -23,7 +23,7 @@ Jer je Gemini koji je napravio igricu zaboravio patchati XSS kodove na stranici.
 
 ## Kako koristiti!
 
-1. Instaliraj najnoviji [Release](https://github.com/jancaticgamer3212/kafanskamafiamodmenu/releases/download/Releases/kafanskamafia.zip)
+1. Instaliraj najnoviji [Release](https://github.com/jancaticgamer3212/kafanskamafiamodmenu/releases)
 2. Extractaj zip
 3. Otvori folder pa otvori fajl xss-lab.cmd
 4. Kafanska mafia ce se ucitati sa Mod Menijem!
