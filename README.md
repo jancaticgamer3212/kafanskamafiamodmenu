@@ -4,5 +4,9 @@
 
 Jer je Gemini koji je napravio igricu zaboravio patchati XSS kodove na stranici. To je lekcija da ne koristi te glupi ai za pravljenje vazni stvari. Koristite Claude AI!!
 
+## Slike
+
+![MENI]()
+
 
 
