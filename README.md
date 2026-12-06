@@ -13,13 +13,13 @@ Jer je Gemini koji je napravio igricu zaboravio patchati XSS kodove na stranici.
 
 ## Funkcije!
 
-Lobby (everyone) napravi novi lobby za svakoga
-Chat (Every lobby) Pise poruku u chat za svaki lobby
-Nickname — pošalje tekst iz polja kao tvoj nadimak u sobi. Svi u sobi vide taj naziv, a ako je stranica ranjiva, njima se izvrši payload. Radi samo u sobi i prvi put zapamti tvoj pravi nadimak.
-Restore nick — vrati tvoj pravi nadimak koji je zapamćen kad si prvi put stisnuo Nickname. Ako ga nisi stisnuo, ništa se ne dogodi. "Remove all tests" također automatski vraća nadimak.
-Popup Posalje popup
-Remove all tests skine sve sta si uradio na stranici
-Roles Promjeni ulogu
+- Lobby (everyone) napravi novi lobby za svakoga
+- Chat (Every lobby) Pise poruku u chat za svaki lobby
+- Nickname — pošalje tekst iz polja kao tvoj nadimak u sobi. Svi u sobi vide taj naziv, a ako je stranica ranjiva, njima se izvrši payload. Radi samo u sobi i prvi put zapamti tvoj pravi nadimak.
+- Restore nick — vrati tvoj pravi nadimak koji je zapamćen kad si prvi put stisnuo Nickname. Ako ga nisi stisnuo, ništa se ne dogodi. "Remove all tests" također automatski vraća nadimak.
+- Popup Posalje popup
+- Remove all tests skine sve sta si uradio na stranici
+- Roles Promjeni ulogu
 
 ## Kako koristiti!
 
@@ -31,3 +31,7 @@ Roles Promjeni ulogu
 ## Prijava Bugova ili dodavanje novih funkcija
 
 - Ako hocete prijaviti bug ili poslati zahjtev za novu funkciju. Onda posalji issue u "Issues" Tab!
+
+## Koliko ti je ovo trebalo vremena da napravis?
+
+- Oko 3-4 Sata.
